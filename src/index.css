@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #fafafa;
+  color: #111;
+}
+button {
+  cursor: pointer;
+  transition: 0.2s;
+}
+button:hover {
+  opacity: 0.9;
+}
